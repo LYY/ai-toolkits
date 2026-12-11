@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/code-yeongyu/senpi/04f0e914136c48eb8d0584bcc3a799ccda0e323a/packages/coding-agent/src/modes/interactive/theme/theme-schema.json",
-  "name": "opencode-aura",
+  "name": "omo-aura",
   "appearance": "dark",
   "vars": {
     "background": "#0f0f0f",

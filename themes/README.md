@@ -4,18 +4,18 @@
 
 | 主题 | 工具 | 外观 |
 | --- | --- | --- |
-| [opencode-aura](./omo/opencode-aura.json) | OmO / Senpi | 深色 |
+| [omo-aura](./omo/omo-aura.json) | OmO / Senpi | 深色 |
 
-## 在 OmO 安装 opencode-aura
+## 在 OmO 安装 omo-aura
 
 在本仓库根目录执行以下命令。`cp -i` 会在覆盖同名主题前询问。
 
 ```sh
 mkdir -p ~/.omo/agent/themes
-cp -i themes/omo/opencode-aura.json ~/.omo/agent/themes/
+cp -i themes/omo/omo-aura.json ~/.omo/agent/themes/
 ```
 
-在 `~/.omo/agent/settings.json` 中把 `theme` 设为 `"opencode-aura"`，保留其他设置，然后重新启动 `omo`。需要切回时，恢复 `theme` 原来的值。如果原先没有这个字段，删掉该字段即可。
+在 `~/.omo/agent/settings.json` 中把 `theme` 设为 `"omo-aura"`，保留其他设置，然后重新启动 `omo`。需要切回时，恢复 `theme` 原来的值。如果原先没有这个字段，删掉该字段即可。
 
 如果修改过 OmO 的 agent 目录，可以用 `omo config agent-dir --json` 查看实际路径，再使用该路径下的 `themes/` 和 `settings.json`。
 
